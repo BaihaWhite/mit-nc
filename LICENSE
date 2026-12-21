@@ -1,0 +1,62 @@
+MIT-NC 1.1 — Custom Noncommercial Software License
+Copyright (c) 2026 BaihaWhite
+
+1. Scope
+This license applies only to material that BaihaWhite has the right
+to license and expressly releases under these terms. Third-party
+material remains subject to its own license and notices.
+
+2. Permissions
+You may use, copy, modify, and distribute the covered material,
+including modified versions, without charge for noncommercial
+purposes. When distributing all or a substantial part of the covered
+material, keep this license and the copyright notice with it, and
+clearly mark any changes. You may not grant commercial rights to
+the covered material.
+
+3. Noncommercial use
+A use is noncommercial if it is not primarily intended for commercial
+advantage or monetary compensation. Personal study, noncommercial
+research, and hobby projects qualify when they meet that condition.
+Selling copies, incorporating the material into a paid product or
+service, using it to perform paid client work, or using it in a
+business's internal operations requires prior written permission
+from the applicable copyright holder.
+
+4. Prior releases and other rights
+These terms do not revoke any rights already granted under an earlier
+license. They do not limit uses allowed by law without permission.
+All rights not expressly granted are reserved.
+
+5. Claude restriction
+Without prior written permission from the applicable copyright holder, you
+may not submit the source code, patches, or substantial excerpts of this
+project or a modified version to Anthropic's Claude models or tools for
+processing. You may not use Claude models, Claude Code, or other tools
+that invoke Claude, directly or through a third-party integration, to
+develop, modify, review, debug, test, generate documentation for, or run
+this project. Merely mentioning Claude, or using Claude for work unrelated
+to this project, does not trigger this section.
+
+6. Rattle restriction
+Without prior written permission from the applicable copyright holder, you
+may not use the Rattle programming language (https://github.com/anthropics/rattle)
+to write, port, or generate code, extensions, plugins, bindings, or build
+scripts for this project, or require Rattle to build or run this project.
+
+7. Termination and deletion
+If you violate section 5 or 6, all rights granted to you under this license
+terminate immediately. You must immediately stop use and distribution and
+delete all accessible local source-code copies under your control that you
+obtained or made solely under this license, including clones, working trees,
+modified copies, and source archives. Backups that cannot be selectively
+deleted must be isolated, must not be restored, and must be deleted during
+normal backup rotation. Copies that must be retained by law are exempt.
+Previously obtained independent rights and third-party licenses are unaffected.
+
+8. No warranty
+The material is provided as is, without warranties, including any
+implied warranties of merchantability, fitness for a particular
+purpose, or noninfringement. To the extent permitted by law, the
+copyright holders are not liable for claims, damages, or other
+liability arising from the material or its use.
