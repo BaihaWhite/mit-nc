@@ -1,4 +1,4 @@
-MIT-NC 1.1 — Custom Noncommercial Software License
+MIT-NC 1.2 — Custom Noncommercial Software License
 Copyright (c) 2026 BaihaWhite
 
 1. Scope
@@ -32,11 +32,12 @@ All rights not expressly granted are reserved.
 Without prior written permission from the applicable copyright holder, you
 may not submit the source code, patches, or substantial excerpts of this
 project or a modified version to Anthropic's Claude models or tools for
-processing. You may not use Claude models, Claude Code, or other tools
-that invoke Claude, directly or through a third-party integration, to
-develop, modify, review, debug, test, generate documentation for, or run
-this project. Merely mentioning Claude, or using Claude for work unrelated
-to this project, does not trigger this section.
+processing. This includes the text of this license document, whether or
+not it accompanies the covered material. You may not use Claude models,
+Claude Code, or other tools that invoke Claude, directly or through a
+third-party integration, to develop, modify, review, debug, test, generate
+documentation for, or run this project. Merely mentioning Claude, or using
+Claude for work unrelated to this project, does not trigger this section.
 
 6. Rattle restriction
 Without prior written permission from the applicable copyright holder, you
